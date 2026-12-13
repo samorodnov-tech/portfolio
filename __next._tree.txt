@@ -1,4 +1,3 @@
-:HL["/portfolio/_next/static/css/75b51121f9210ae5.css","style"]
-2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"(ru)","h":112,"c":"$Q2"}]]
-0:{"b":"Y6ZbRzgcKGE_mLd2sUKVY","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+2:[["children",{"s":"__PAGE__","h":128}]]
+1:[["children",{"s":"(ru)","h":48,"c":"$Q2"}]]
+0:{"b":"VOKMfWkv4HV59wHJThJg2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
